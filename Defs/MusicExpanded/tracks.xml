@@ -1,0 +1,1168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ============================= -->
+  <!-- CUE: None -->
+  <!-- Ambient/AMbience for just playing -->
+  <!-- ============================= -->
+
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_002</defName>
+    <label>Omori – WHITE SPACE</label>
+    <clipPath>MusicExpanded/Omori/002 - WHITE SPACE</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_003</defName>
+    <label>Omori – Lost At A Sleepover</label>
+    <clipPath>MusicExpanded/Omori/003 - Lost At A Sleepover</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_004</defName>
+    <label>Omori – Spaces In-Between</label>
+    <clipPath>MusicExpanded/Omori/004 - Spaces In-Between</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_005</defName>
+    <label>Omori – By Your Side</label>
+    <clipPath>MusicExpanded/Omori/005 - By Your Side.</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_007</defName>
+    <label>Omori – 100 Sunny</label>
+    <clipPath>MusicExpanded/Omori/007 - 100 Sunny</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_008</defName>
+    <label>Omori – Trouble Brewing</label>
+    <clipPath>MusicExpanded/Omori/008 - Trouble Brewing</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_010</defName>
+    <label>Omori – So, How_d We Do</label>
+    <clipPath>MusicExpanded/Omori/010 - So, How_d We Do</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_011</defName>
+    <label>Omori – It's Okay To Try Again...</label>
+    <clipPath>MusicExpanded/Omori/011 - It_s Okay To Try Again...</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_012</defName>
+    <label>Omori – Trees...</label>
+    <clipPath>MusicExpanded/Omori/012 - Trees...</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_013</defName>
+    <label>Omori – A Home For Flowers (Tulip)</label>
+    <clipPath>MusicExpanded/Omori/013 - A Home For Flowers (Tulip)</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_014</defName>
+    <label>Omori – Acrophobia</label>
+    <clipPath>MusicExpanded/Omori/014 - Acrophobia</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_016</defName>
+    <label>Omori – A Place By A Lake</label>
+    <clipPath>MusicExpanded/Omori/016 - A Place By A Lake</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_017</defName>
+    <label>Omori – Forest Chillin_</label>
+    <clipPath>MusicExpanded/Omori/017 - Forest Chillin_</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_018</defName>
+    <label>Omori – Poems In The Fog</label>
+    <clipPath>MusicExpanded/Omori/018 - Poems In The Fog</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_019</defName>
+    <label>Omori – Space Road 1979</label>
+    <clipPath>MusicExpanded/Omori/019 - Space Road 1979</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_020</defName>
+    <label>Omori – See In Your Fantasy</label>
+    <clipPath>MusicExpanded/Omori/020 - See In Your Fantasy</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_021</defName>
+    <label>Omori – Sugar Star Planetarium</label>
+    <clipPath>MusicExpanded/Omori/021 - Sugar Star Planetarium</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_022</defName>
+    <label>Omori – Lost, Then Found!</label>
+    <clipPath>MusicExpanded/Omori/022 - Lost, Then Found!</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_024</defName>
+    <label>Omori – Recycling Is A Concept!</label>
+    <clipPath>MusicExpanded/Omori/024 - Recycling Is A Concept!</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_025</defName>
+    <label>Omori – Lovesick – 80,000 Lightyears</label>
+    <clipPath>MusicExpanded/Omori/025 - Lovesick - 80,000 Lightyears</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_026</defName>
+    <label>Omori – I Will Catch Up!</label>
+    <clipPath>MusicExpanded/Omori/026 - I Will Catch Up!</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_027</defName>
+    <label>Omori – Three Bar Logos</label>
+    <clipPath>MusicExpanded/Omori/027 - Three Bar Logos</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_028</defName>
+    <label>Omori – YO DJ PUMP THIS PARTY</label>
+    <clipPath>MusicExpanded/Omori/028 - YO DJ PUMP THIS PARTY</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_029</defName>
+    <label>Omori – Good For Health, Bad For Imagination</label>
+    <clipPath>MusicExpanded/Omori/029 - Good For Health, Bad For Imagination</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_030</defName>
+    <label>Omori – Snow Forest – A Single Flower Blooms</label>
+    <clipPath>MusicExpanded/Omori/030 - Snow Forest - A Single Flower Blooms</clipPath>
+  </MusicExpanded.TrackDef>
+   <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_031</defName>
+    <label>Omori – White Surf Style</label>
+    <clipPath>MusicExpanded/Omori/031 - White Surf Style</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_032</defName>
+    <label>Omori – Stardust Diving</label>
+    <clipPath>MusicExpanded/Omori/032 - Stardust Diving</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_033</defName>
+    <label>Omori – Oh My God..</label>
+    <clipPath>MusicExpanded/Omori/033 - Oh My God.</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_034</defName>
+    <label>Omori – A Rose By Another Other Name....</label>
+    <clipPath>MusicExpanded/Omori/034 - A Rose By Another Other Name...</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_035</defName>
+    <label>Omori – Stardust Dusting</label>
+    <clipPath>MusicExpanded/Omori/035 - Stardust Dusting</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_036</defName>
+    <label>Omori – CHAOS ASSEMBLY</label>
+    <clipPath>MusicExpanded/Omori/036 - CHAOS ASSEMBLY</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_037</defName>
+    <label>Omori – The Elegance Of The Mysterious And Distant</label>
+    <clipPath>MusicExpanded/Omori/037 - The Elegance Of The Mysterious And Distant</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_038</defName>
+    <label>Omori – Space Boyfriend_s Tape - I Want Nothing More</label>
+    <clipPath>MusicExpanded/Omori/038 - Space Boyfriend_s Tape - I Want Nothing More</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_039</defName>
+    <label>Omori – Trouble - NEVER-ALWAYS</label>
+    <clipPath>MusicExpanded/Omori/039 - Trouble - NEVER-ALWAYS</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_040</defName>
+    <label>Omori – You Were Wrong. Go Back..</label>
+    <clipPath>MusicExpanded/Omori/040 - You Were Wrong. Go Back.</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_041</defName>
+    <label>Omori – Such A Time We Had Together</label>
+    <clipPath>MusicExpanded/Omori/041 - Such A Time We Had Together</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_042</defName>
+    <label>Omori – Photograph</label>
+    <clipPath>MusicExpanded/Omori/042 - Photograph</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_043</defName>
+    <label>Omori – Finding Shapes In The Clouds</label>
+    <clipPath>MusicExpanded/Omori/043 - Finding Shapes In The Clouds</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_044</defName>
+    <label>Omori – Where We Used To Play</label>
+    <clipPath>MusicExpanded/Omori/044 - Where We Used To Play</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_045</defName>
+    <label>Omori – Bargain Bin Boys</label>
+    <clipPath>MusicExpanded/Omori/045 - Bargain Bin Boys</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_046</defName>
+    <label>Omori – Woof</label>
+    <clipPath>MusicExpanded/Omori/046 - Woof</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_047</defName>
+    <label>Omori – Realistic Space Simulation</label>
+    <clipPath>MusicExpanded/Omori/047 - Realistic Space Simulation</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_048</defName>
+    <label>Omori – Jash Bash</label>
+    <clipPath>MusicExpanded/Omori/048 - Jash Bash</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_049</defName>
+    <label>Omori – Jash Bash 2 - New Age Of Heroes</label>
+    <clipPath>MusicExpanded/Omori/049 - Jash Bash 2 - New Age Of Heroes</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_050</defName>
+    <label>Omori – Jash Bash 3 - Jashpocalypse Infiity</label>
+    <clipPath>MusicExpanded/Omori/050 - Jash Bash 3 - Jashpocalypse Infiity</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_051</defName>
+    <label>Omori – Clash Of Jash</label>
+    <clipPath>MusicExpanded/Omori/051 - Clash Of Jash</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_052</defName>
+    <label>Omori – Take A Load Off</label>
+    <clipPath>MusicExpanded/Omori/052 - Take A Load Off</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_053</defName>
+    <label>Omori – I Prefer My Pizza 90_ Grease</label>
+    <clipPath>MusicExpanded/Omori/053 - I Prefer My Pizza 90_ Grease</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_054</defName>
+    <label>Omori – Fresh...Ish....</label>
+    <clipPath>MusicExpanded/Omori/054 - Fresh...Ish...</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_055</defName>
+    <label>Omori – High Fructose Headache</label>
+    <clipPath>MusicExpanded/Omori/055 - High Fructose Headache</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_056</defName>
+    <label>Omori – I Think My Dad Shops Here....</label>
+    <clipPath>MusicExpanded/Omori/056 - I Think My Dad Shops Here...</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_057</defName>
+    <label>Omori – Just Leave Me Alone</label>
+    <clipPath>MusicExpanded/Omori/057 - Just Leave Me Alone</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_058</defName>
+    <label>Omori – Cram It Wad</label>
+    <clipPath>MusicExpanded/Omori/058 - Cram It Wad</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_059</defName>
+    <label>Omori – Respite</label>
+    <clipPath>MusicExpanded/Omori/059 - Respite</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_060</defName>
+    <label>Omori – It Means Everything..</label>
+    <clipPath>MusicExpanded/Omori/060 - It Means Everything.</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_061</defName>
+    <label>Omori – See You Tomorrow</label>
+    <clipPath>MusicExpanded/Omori/061 - See You Tomorrow</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_062</defName>
+    <label>Omori – A Home For Flowers (Empty)</label>
+    <clipPath>MusicExpanded/Omori/062 - A Home For Flowers (Empty)</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_063</defName>
+    <label>Omori – Help Me</label>
+    <clipPath>MusicExpanded/Omori/063 - Help Me</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_064</defName>
+    <label>Omori – Arachnophobia</label>
+    <clipPath>MusicExpanded/Omori/064 - Arachnophobia</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_065</defName>
+    <label>Omori – Something, Alone</label>
+    <clipPath>MusicExpanded/Omori/065 - Something, Alone</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_066</defName>
+    <label>Omori – Fade</label>
+    <clipPath>MusicExpanded/Omori/066 - Fade</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_067</defName>
+    <label>Omori – The Heart of the Desert</label>
+    <clipPath>MusicExpanded/Omori/067 - The Heart of the Desert</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_068</defName>
+    <label>Omori – Puddles</label>
+    <clipPath>MusicExpanded/Omori/068 - Puddles</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_069</defName>
+    <label>Omori – PRANKED..</label>
+    <clipPath>MusicExpanded/Omori/069 - PRANKED.</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_070</defName>
+    <label>Omori – An Archaeic Resonance</label>
+    <clipPath>MusicExpanded/Omori/070 - An Archaeic Resonance</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_071</defName>
+    <label>Omori – -X- Marks The Spot!</label>
+    <clipPath>MusicExpanded/Omori/071 - -X- Marks The Spot!</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_072</defName>
+    <label>Omori – Those Who Forget History</label>
+    <clipPath>MusicExpanded/Omori/072 - Those Who Forget History</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_073</defName>
+    <label>Omori – Tumbleweeds</label>
+    <clipPath>MusicExpanded/Omori/073 - Tumbleweeds</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_074</defName>
+    <label>Omori – Pyrefly Forest - Cat_s Cradle</label>
+    <clipPath>MusicExpanded/Omori/074 - Pyrefly Forest - Cat_s Cradle</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_075</defName>
+    <label>Omori – Forest Frenzy</label>
+    <clipPath>MusicExpanded/Omori/075 - Forest Frenzy</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_076</defName>
+    <label>Omori – Sweet Paralysis</label>
+    <clipPath>MusicExpanded/Omori/076 - Sweet Paralysis</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_077</defName>
+    <label>Omori – Sweetheart_s Quest for Hearts</label>
+    <clipPath>MusicExpanded/Omori/077 - Sweetheart_s Quest for Hearts</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_078</defName>
+    <label>Omori – How...sad!</label>
+    <clipPath>MusicExpanded/Omori/078 - How...sad!</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_079</defName>
+    <label>Omori – How...tragic!</label>
+    <clipPath>MusicExpanded/Omori/079 - How...tragic!</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_080</defName>
+    <label>Omori – Eternal Dungeon</label>
+    <clipPath>MusicExpanded/Omori/080 - Eternal Dungeon</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_081</defName>
+    <label>Omori – Splintered Sweets In The Castle</label>
+    <clipPath>MusicExpanded/Omori/081 - Splintered Sweets In The Castle</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_082</defName>
+    <label>Omori – Wandering Rose</label>
+    <clipPath>MusicExpanded/Omori/082 - Wandering Rose</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_083</defName>
+    <label>Omori – Stationary Rose</label>
+    <clipPath>MusicExpanded/Omori/083 - Stationary Rose</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_084</defName>
+    <label>Omori – Valour Against All Odds</label>
+    <clipPath>MusicExpanded/Omori/084 - Valour Against All Odds</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_085</defName>
+    <label>Omori – I Definitely Promised You A Rose Garden</label>
+    <clipPath>MusicExpanded/Omori/085 - I Definitely Promised You A Rose Garden</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_086</defName>
+    <label>Omori – World_s End Valentine</label>
+    <clipPath>MusicExpanded/Omori/086 - World_s End Valentine</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_087</defName>
+    <label>Omori – I Just Love The 50s!!!</label>
+    <clipPath>MusicExpanded/Omori/087 - I Just Love The 50s!!!</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_088</defName>
+    <label>Omori – Lost Library</label>
+    <clipPath>MusicExpanded/Omori/088 - Lost Library</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_089</defName>
+    <label>Omori – Bookcase</label>
+    <clipPath>MusicExpanded/Omori/089 - Bookcase</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_090</defName>
+    <label>Omori – Thrifted Tchotchkes</label>
+    <clipPath>MusicExpanded/Omori/090 - Thrifted Tchotchkes</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_091</defName>
+    <label>Omori – Swirly 1000x</label>
+    <clipPath>MusicExpanded/Omori/091 - Swirly 1000x</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_092</defName>
+    <label>Omori – Dear Little Brother....</label>
+    <clipPath>MusicExpanded/Omori/092 - Dear Little Brother...</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_093</defName>
+    <label>Omori – Thalassophobia</label>
+    <clipPath>MusicExpanded/Omori/093 - Thalassophobia</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_094</defName>
+    <label>Omori – Water</label>
+    <clipPath>MusicExpanded/Omori/094 - Water</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_095</defName>
+    <label>Omori – Hanging With The Boys</label>
+    <clipPath>MusicExpanded/Omori/095 - Hanging With The Boys</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_096</defName>
+    <label>Omori – WHITE SPACE</label>
+    <clipPath>MusicExpanded/Omori/096 - WHITE SPACE</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_097</defName>
+    <label>Omori – Origin</label>
+    <clipPath>MusicExpanded/Omori/097 - Origin</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_098</defName>
+    <label>Omori – Long Way Down....</label>
+    <clipPath>MusicExpanded/Omori/098 - Long Way Down...</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_099</defName>
+    <label>Omori – The Last Resort</label>
+    <clipPath>MusicExpanded/Omori/099 - The Last Resort</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_100</defName>
+    <label>Omori – Not-So-Empty-House</label>
+    <clipPath>MusicExpanded/Omori/100 - Not-So-Empty-House</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_101</defName>
+    <label>Omori – It_s A Ghost DanceI</label>
+    <clipPath>MusicExpanded/Omori/101 - It_s A Ghost DanceI</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_102</defName>
+    <label>Omori – Room for 4</label>
+    <clipPath>MusicExpanded/Omori/102 - Room for 4</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_103</defName>
+    <label>Omori – Gator Gambol</label>
+    <clipPath>MusicExpanded/Omori/103 - Gator Gambol</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_104</defName>
+    <label>Omori – Clams Clams Clams</label>
+    <clipPath>MusicExpanded/Omori/104 - Clams Clams Clams</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_105</defName>
+    <label>Omori – Jawbreaker</label>
+    <clipPath>MusicExpanded/Omori/105 - Jawbreaker</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_106</defName>
+    <label>Omori – GOLDENVENGEANCE</label>
+    <clipPath>MusicExpanded/Omori/106 - GOLDENVENGEANCE</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_107</defName>
+    <label>Omori – Underwater Highway</label>
+    <clipPath>MusicExpanded/Omori/107 - Underwater Highway</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_108</defName>
+    <label>Omori – Squall</label>
+    <clipPath>MusicExpanded/Omori/108 - Squall</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_109</defName>
+    <label>Omori – Aquifer-IV</label>
+    <clipPath>MusicExpanded/Omori/109 - Aquifer-IV</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_110</defName>
+    <label>Omori – Numbers-4Q</label>
+    <clipPath>MusicExpanded/Omori/110 - Numbers-4Q</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_111</defName>
+    <label>Omori – Sinking</label>
+    <clipPath>MusicExpanded/Omori/111 - Sinking</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_112</defName>
+    <label>Omori – H20_HCL</label>
+    <clipPath>MusicExpanded/Omori/112 - H20_HCL</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_113</defName>
+    <label>Omori – Chemistry On and On</label>
+    <clipPath>MusicExpanded/Omori/113 - Chemistry On and On</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_114</defName>
+    <label>Omori – But I Wanna See It All With You!</label>
+    <clipPath>MusicExpanded/Omori/114 - But I Wanna See It All With You!</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_115</defName>
+    <label>Omori – Grimey</label>
+    <clipPath>MusicExpanded/Omori/115 - Grimey</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_116</defName>
+    <label>Omori – Underwater Prom Queens</label>
+    <clipPath>MusicExpanded/Omori/116 - Underwater Prom Queens</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_117</defName>
+    <label>Omori – Whale Whale Whale</label>
+    <clipPath>MusicExpanded/Omori/117 - Whale Whale Whale</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_118</defName>
+    <label>Omori – Swallow Hollow</label>
+    <clipPath>MusicExpanded/Omori/118 - Swallow Hollow</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_119</defName>
+    <label>Omori – Gross....</label>
+    <clipPath>MusicExpanded/Omori/119 - Gross...</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_120</defName>
+    <label>Omori – That One Song But It_s Some Mermaids</label>
+    <clipPath>MusicExpanded/Omori/120 - That One Song But It_s Some Mermaids</clipPath>
+  </MusicExpanded.TrackDef>
+   <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_121</defName>
+    <label>Omori – Undertow</label>
+    <clipPath>MusicExpanded/Omori/121 - Undertow</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_122</defName>
+    <label>Omori – WHITE SPACE</label>
+    <clipPath>MusicExpanded/Omori/122 - WHITE SPACE</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_123</defName>
+    <label>Omori – Fermentation Disorientation</label>
+    <clipPath>MusicExpanded/Omori/123 - Fermentation Disorientationmp3</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_124</defName>
+    <label>Omori – Flouring With You</label>
+    <clipPath>MusicExpanded/Omori/124 - Flouring With You</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_125</defName>
+    <label>Omori – BREADY STEADY GO</label>
+    <clipPath>MusicExpanded/Omori/125 - BREADY STEADY GO</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_126</defName>
+    <label>Omori – Recycling Really Is A Concept</label>
+    <clipPath>MusicExpanded/Omori/126 - Recycling Really Is A Concept</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_127</defName>
+    <label>Omori – Remember To Be Patient</label>
+    <clipPath>MusicExpanded/Omori/127 - Remember To Be Patient</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_128</defName>
+    <label>Omori – Cold!</label>
+    <clipPath>MusicExpanded/Omori/128 - Cold!</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_129</defName>
+    <label>Omori – You Cannot Go Back</label>
+    <clipPath>MusicExpanded/Omori/129 - You Cannot Go Back</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_130</defName>
+    <label>Omori – Tee-hee Time</label>
+    <clipPath>MusicExpanded/Omori/130 - Tee-hee Time</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_131</defName>
+    <label>Omori – Welcome Again..</label>
+    <clipPath>MusicExpanded/Omori/131 - Welcome Again.</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_132</defName>
+    <label>Omori – Fleur</label>
+    <clipPath>MusicExpanded/Omori/132 - Fleur</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_133</defName>
+    <label>Omori – Distance</label>
+    <clipPath>MusicExpanded/Omori/133 - Distance</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_134</defName>
+    <label>Omori – Drone</label>
+    <clipPath>MusicExpanded/Omori/134 - Drone</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_135</defName>
+    <label>Omori – Calm</label>
+    <clipPath>MusicExpanded/Omori/135 - Calm</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_136</defName>
+    <label>Omori – Glade</label>
+    <clipPath>MusicExpanded/Omori/136 - Glade</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_137</defName>
+    <label>Omori – 56-12-2</label>
+    <clipPath>MusicExpanded/Omori/137 - 56-12-2</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_138</defName>
+    <label>Omori – Bloom</label>
+    <clipPath>MusicExpanded/Omori/138 - Bloom</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_139</defName>
+    <label>Omori – August_Water</label>
+    <clipPath>MusicExpanded/Omori/139 - August_Water</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_140</defName>
+    <label>Omori – 5ths</label>
+    <clipPath>MusicExpanded/Omori/140 - 5ths</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_141</defName>
+    <label>Omori – Waiting For....</label>
+    <clipPath>MusicExpanded/Omori/141 - Waiting For...</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_142</defName>
+    <label>Omori – Nawa</label>
+    <clipPath>MusicExpanded/Omori/142 - Nawa</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_143</defName>
+    <label>Omori – White Pillars</label>
+    <clipPath>MusicExpanded/Omori/143 - White Pillars</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_144</defName>
+    <label>Omori – Come and See</label>
+    <clipPath>MusicExpanded/Omori/144 - Come and See</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_145</defName>
+    <label>Omori – Friends..</label>
+    <clipPath>MusicExpanded/Omori/145 - Friends.</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_146</defName>
+    <label>Omori – Friendsssssss..</label>
+    <clipPath>MusicExpanded/Omori/146 - Friendsssssss.</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_147</defName>
+    <label>Omori – Orchard</label>
+    <clipPath>MusicExpanded/Omori/147 - Orchard</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_148</defName>
+    <label>Omori – Temple</label>
+    <clipPath>MusicExpanded/Omori/148 - Temple</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_149</defName>
+    <label>Omori – Look</label>
+    <clipPath>MusicExpanded/Omori/149 - Look</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_151</defName>
+    <label>Omori – Listening</label>
+    <clipPath>MusicExpanded/Omori/151 - Listening</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_153</defName>
+    <label>Omori – Do You Remember</label>
+    <clipPath>MusicExpanded/Omori/153 - Do You Remember</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_154</defName>
+    <label>Omori – Playing Forever</label>
+    <clipPath>MusicExpanded/Omori/154 - Playing Forever</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_155</defName>
+    <label>Omori – Treehouse - Here We Are, Together Again</label>
+    <clipPath>MusicExpanded/Omori/155 - Treehouse - Here We Are, Together Againmp3</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_156</defName>
+    <label>Omori – Save</label>
+    <clipPath>MusicExpanded/Omori/156 - Save</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_157</defName>
+    <label>Omori – Something</label>
+    <clipPath>MusicExpanded/Omori/157 - Something</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_158</defName>
+    <label>Omori – A Home For Flowers (Daisy)</label>
+    <clipPath>MusicExpanded/Omori/158 - A Home For Flowers (Daisy)</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_159</defName>
+    <label>Omori – Remina</label>
+    <clipPath>MusicExpanded/Omori/159 - Remina</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_160</defName>
+    <label>Omori – Normal..</label>
+    <clipPath>MusicExpanded/Omori/160 - Normal.</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_161</defName>
+    <label>Omori – Your Catastrophes</label>
+    <clipPath>MusicExpanded/Omori/161 - Your Catastrophes</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_162</defName>
+    <label>Omori – Your Catastrophes - Procession</label>
+    <clipPath>MusicExpanded/Omori/162 - Your Catastrophes - Procession</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_163</defName>
+    <label>Omori – Crossroads</label>
+    <clipPath>MusicExpanded/Omori/163 - Crossroads</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_164</defName>
+    <label>Omori – The Violin</label>
+    <clipPath>MusicExpanded/Omori/164 - The Violin</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_165</defName>
+    <label>Omori – A Home For Flowers (Sunflower)</label>
+    <clipPath>MusicExpanded/Omori/165 - A Home For Flowers (Sunflower)</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_166</defName>
+    <label>Omori – You Must Carry On..</label>
+    <clipPath>MusicExpanded/Omori/166 - You Must Carry On.</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_167</defName>
+    <label>Omori – Remembrance..</label>
+    <clipPath>MusicExpanded/Omori/167 - Remembrance.</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_168</defName>
+    <label>Omori – OMORI</label>
+    <clipPath>MusicExpanded/Omori/168 - OMORI</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_170</defName>
+    <label>Omori – Try Again Little Brother</label>
+    <clipPath>MusicExpanded/Omori/170 - Try Again Little Brother</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_172</defName>
+    <label>Omori – DUET</label>
+    <clipPath>MusicExpanded/Omori/172 - DUET</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_173</defName>
+    <label>Omori – Gone</label>
+    <clipPath>MusicExpanded/Omori/173 - Gone</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_174</defName>
+    <label>Omori – Wake Up</label>
+    <clipPath>MusicExpanded/Omori/174 - Wake Up</clipPath>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_177</defName>
+    <label>Omori – Good Morning</label>
+    <clipPath>MusicExpanded/Omori/177 - Good Morning</clipPath>
+  </MusicExpanded.TrackDef>
+
+  <!-- ============================= -->
+  <!-- CUE: MainMenu & Credits -->
+  <!-- Title/menu screens & end-credits sequence -->
+  <!-- ============================= -->
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_001</defName>
+    <label>Omori – Title</label>
+    <clipPath>MusicExpanded/Omori/001 - Title</clipPath>
+    <cue>MainMenu</cue>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_006</defName>
+    <label>Omori – Let's Get Together Now!</label>
+    <clipPath>MusicExpanded/Omori/006 - Let_s Get Together Now!</clipPath>
+    <cue>MainMenu</cue>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_179</defName>
+    <label>Omori – Fin</label>
+    <clipPath>MusicExpanded/Omori/179 - Fin</clipPath>
+    <cue>Credits</cue>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_178</defName>
+    <label>Omori – My Time</label>
+    <clipPath>MusicExpanded/Omori/178 - My Time</clipPath>
+    <cue>Credits</cue>
+  </MusicExpanded.TrackDef>
+
+  <!-- ============================= -->
+  <!-- CUE: BattleSmall -->
+  <!-- Standard skirmishes/combat -->
+  <!-- ============================= -->
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_009</defName>
+    <label>Omori – Push and Shove</label>
+    <clipPath>MusicExpanded/Omori/009 - Push _ Shove</clipPath>
+    <cue>BattleMedium</cue>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_015</defName>
+    <label>Omori – Tussle Among Trees</label>
+    <clipPath>MusicExpanded/Omori/015 - Tussle Among Trees</clipPath>
+    <cue>BattleSmall</cue>
+  </MusicExpanded.TrackDef>
+
+  <!-- ============================= -->
+  <!-- CUE: BattleMedium -->
+  <!-- Mid-tier encounters -->
+  <!-- ============================= -->
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_150</defName>
+    <label>Omori – Bad Morning</label>
+    <clipPath>MusicExpanded/Omori/150 - Bad Morning</clipPath>
+    <cue>BattleMedium</cue>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_152</defName>
+    <label>Omori – A Red Shape</label>
+    <clipPath>MusicExpanded/Omori/152 - A Red Shape</clipPath>
+    <cue>BattleMedium</cue>
+  </MusicExpanded.TrackDef>
+
+  <!-- ============================= -->
+  <!-- CUE: BattleLarge -->
+  <!-- Large-scale fights -->
+  <!-- ============================= -->
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_175</defName>
+    <label>Omori – Clean Slate</label>
+    <clipPath>MusicExpanded/Omori/175 - Clean Slate</clipPath>
+    <cue>BattleLarge</cue>
+  </MusicExpanded.TrackDef>
+
+  <!-- ============================= -->
+  <!-- CUE: BattleLegendary -->
+  <!-- Boss & legendary encounters -->
+  <!-- ============================= -->
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_023</defName>
+    <label>Omori – THE VENGEANCE FOR THOSE LOST IN DARKNESS</label>
+    <clipPath>MusicExpanded/Omori/023 - THE VENGEANCE FOR THOSE LOST IN DARKNESS</clipPath>
+    <cue>BattleLegendary</cue>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_169</defName>
+    <label>Omori – OMORI - ALTER</label>
+    <clipPath>MusicExpanded/Omori/169 - OMORI - ALTER</clipPath>
+    <cue>BattleLegendary</cue>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_171</defName>
+    <label>Omori – Persevere</label>
+    <clipPath>MusicExpanded/Omori/171 - Persevere</clipPath>
+    <cue>BattleLegendary</cue>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_176</defName>
+    <label>Omori – The Truth</label>
+    <clipPath>MusicExpanded/Omori/176 - The Truth</clipPath>
+    <cue>BattleLegendary</cue>
+  </MusicExpanded.TrackDef>
+
+  <!-- ============================= -->
+  <!-- CUE: Anomaly – Tier 0 Incidents -->
+  <!-- Small, early warnings -->
+  <!-- ============================= -->
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_001</defName>
+    <label>Omori – Push and Shove</label>
+    <clipPath>MusicExpanded/Omori/009 - Push _ Shove</clipPath>
+    <cue>Custom</cue>
+    <cueData>SmallShamblerSwarm</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_002</defName>
+    <label>Omori – An Archaeic Resonance</label>
+    <clipPath>MusicExpanded/Omori/070 - An Archaeic Resonance</clipPath>
+    <cue>Custom</cue>
+    <cueData>PsychicRitualSiege</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_003</defName>
+    <label>Omori – THE VENGEANCE FOR THOSE LOST IN DARKNESS</label>
+    <clipPath>MusicExpanded/Omori/023 - THE VENGEANCE FOR THOSE LOST IN DARKNESS</clipPath>
+    <cue>Custom</cue>
+    <cueData>ShamblerAssault</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_004</defName>
+    <label>Omori – CHAOS ASSEMBLY</label>
+    <clipPath>MusicExpanded/Omori/036 - CHAOS ASSEMBLY</clipPath>
+    <cue>Custom</cue>
+    <cueData>CreepJoinerJoin</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_005</defName>
+    <label>Omori – Forest Frenzy</label>
+    <clipPath>MusicExpanded/Omori/075 - Forest Frenzy</clipPath>
+    <cue>Custom</cue>
+    <cueData>ShamblerSwarm</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_006</defName>
+    <label>Omori – The Truth</label>
+    <clipPath>MusicExpanded/Omori/176 - The Truth</clipPath>
+    <cue>Custom</cue>
+    <cueData>DistressCall</cueData>
+  </MusicExpanded.TrackDef>
+
+  <!-- ============================= -->
+  <!-- CUE: Anomaly – Tier 1 Incidents -->
+  <!-- Major assaults and swarms -->
+  <!-- ============================= -->
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_007</defName>
+    <label>Omori – Splintered Sweets In The Castle</label>
+    <clipPath>MusicExpanded/Omori/081 - Splintered Sweets In The Castle</clipPath>
+    <cue>Custom</cue>
+    <cueData>SightstealerArrival</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_008</defName>
+    <label>Omori – High Fructose Headache</label>
+    <clipPath>MusicExpanded/Omori/055 - High Fructose Headache</clipPath>
+    <cue>Custom</cue>
+    <cueData>FleshbeastAttack</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_009</defName>
+    <label>Omori – Clash Of Jash</label>
+    <clipPath>MusicExpanded/Omori/051 - Clash Of Jash</clipPath>
+    <cue>Custom</cue>
+    <cueData>ChimeraAssault</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_010</defName>
+    <label>Omori – It_s Okay To Try Again....</label>
+    <clipPath>MusicExpanded/Omori/011 - It_s Okay To Try Again...</clipPath>
+    <cue>Custom</cue>
+    <cueData>HateChanters</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_011</defName>
+    <label>Omori – I Just Love The 50s!!!</label>
+    <clipPath>MusicExpanded/Omori/087 - I Just Love The 50s!!!</clipPath>
+    <cue>Custom</cue>
+    <cueData>GorehulkAssault</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_012</defName>
+    <label>Omori – Jash Bash</label>
+    <clipPath>MusicExpanded/Omori/048 - Jash Bash</clipPath>
+    <cue>Custom</cue>
+    <cueData>DevourerAssault</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_013</defName>
+    <label>Omori – Tumbleweeds</label>
+    <clipPath>MusicExpanded/Omori/073 - Tumbleweeds</clipPath>
+    <cue>Custom</cue>
+    <cueData>SightstealerSwarm</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_014</defName>
+    <label>Omori – Underwater Highway</label>
+    <clipPath>MusicExpanded/Omori/107 - Underwater Highway</clipPath>
+    <cue>Custom</cue>
+    <cueData>DevourerWaterAssault</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_015</defName>
+    <label>Omori – Puddles</label>
+    <clipPath>MusicExpanded/Omori/068 - Puddles</clipPath>
+    <cue>Custom</cue>
+    <cueData>ShamblerSwarmAnimals</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_016</defName>
+    <label>Omori – It_s A Ghost DanceI</label>
+    <clipPath>MusicExpanded/Omori/101 - It_s A Ghost DanceI</clipPath>
+    <cue>Custom</cue>
+    <cueData>GhoulAttack</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_017</defName>
+    <label>Omori – Aquifer-IV</label>
+    <clipPath>MusicExpanded/Omori/109 - Aquifer-IV</clipPath>
+    <cue>Custom</cue>
+    <cueData>MetalHorrorImplantation</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_018</defName>
+    <label>Omori – Remembrance..</label>
+    <clipPath>MusicExpanded/Omori/167 - Remembrance.</clipPath>
+    <cue>Custom</cue>
+    <cueData>DeathPall</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_019</defName>
+    <label>Omori – OMORI - ALTER</label>
+    <clipPath>MusicExpanded/Omori/169 - OMORI - ALTER</clipPath>
+    <cue>Custom</cue>
+    <cueData>Revenant</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_020</defName>
+    <label>Omori – A Home For Flowers (Empty)</label>
+    <clipPath>MusicExpanded/Omori/062 - A Home For Flowers (Empty)</clipPath>
+    <cue>Custom</cue>
+    <cueData>TwistedObelisk</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_021</defName>
+    <label>Omori – A Home For Flowers (Daisy)</label>
+    <clipPath>MusicExpanded/Omori/158 - A Home For Flowers (Daisy)</clipPath>
+    <cue>Custom</cue>
+    <cueData>CorruptedObelisk</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_022</defName>
+    <label>Omori – A Home For Flowers (Sunflower)</label>
+    <clipPath>MusicExpanded/Omori/165 - A Home For Flowers (Sunflower)</clipPath>
+    <cue>Custom</cue>
+    <cueData>WarpedObelisk</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_023</defName>
+    <label>Omori – Snow Forest – A Single Flower Blooms</label>
+    <clipPath>MusicExpanded/Omori/030 - Snow Forest - A Single Flower Blooms</clipPath>
+    <cue>Custom</cue>
+    <cueData>MysteriousCargoUnnaturalCorpse</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_024</defName>
+    <label>Omori – Photograph</label>
+    <clipPath>MusicExpanded/Omori/042 - Photograph</clipPath>
+    <cue>Custom</cue>
+    <cueData>MysteriousCargoGoldenCube</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_025</defName>
+    <label>Omori – Crossroads</label>
+    <clipPath>MusicExpanded/Omori/163 - Crossroads</clipPath>
+    <cue>Custom</cue>
+    <cueData>MysteriousCargoRevenantSpine</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_026</defName>
+    <label>Omori – World_s End Valentine</label>
+    <clipPath>MusicExpanded/Omori/086 - World_s End Valentine</clipPath>
+    <cue>Custom</cue>
+    <cueData>FrenziedAnimals</cueData>
+  </MusicExpanded.TrackDef>
+
+  <!-- ============================= -->
+  <!-- CUE: Anomaly – Tier 2 Incidents -->
+  <!-- World-ending horrors -->
+  <!-- ============================= -->
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_027</defName>
+    <label>Omori – Whale Whale Whale</label>
+    <clipPath>MusicExpanded/Omori/117 - Whale Whale Whale</clipPath>
+    <cue>Custom</cue>
+    <cueData>PitGate</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_028</defName>
+    <label>Omori – Bloom</label>
+    <clipPath>MusicExpanded/Omori/138 - Bloom</clipPath>
+    <cue>Custom</cue>
+    <cueData>FleshmassHeart</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_029</defName>
+    <label>Omori – Thalassophobia</label>
+    <clipPath>MusicExpanded/Omori/093 - Thalassophobia</clipPath>
+    <cue>Custom</cue>
+    <cueData>UnnaturalDarkness</cueData>
+  </MusicExpanded.TrackDef>
+  <MusicExpanded.TrackDef>
+    <defName>ME_OMORI_ANOM_030</defName>
+    <label>Omori – Stationary Rose</label>
+    <clipPath>MusicExpanded/Omori/083 - Stationary Rose</clipPath>
+    <cue>Custom</cue>
+    <cueData>Nociosphere</cueData>
+  </MusicExpanded.TrackDef>
+
+</Defs>
